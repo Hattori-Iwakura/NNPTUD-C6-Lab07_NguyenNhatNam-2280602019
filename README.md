@@ -1,1 +1,1 @@
-# NNPTUD-C6_lab06_NguyenNhatNam_2280602019
+Nguyen Nhat Nam - 2280602019
